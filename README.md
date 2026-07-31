@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Homebrew formulae for [Syndeo-AI](https://github.com/Syndeo-AI). The single `resyndeo` formula installs the macOS binary that bootstraps a local k3d cluster and runs the in-cluster daemon.
+Homebrew formulae for [Syndeo-AI](https://github.com/Syndeo-AI). The single `resyndeo` formula installs the macOS/Linux CLI binary for Resyndeo Cloud (login, ship, and manage apps from your terminal).
 
 ## Install
 
@@ -9,7 +9,7 @@ brew install Syndeo-AI/tap/resyndeo
 resyndeo --help
 ```
 
-Depends on `helm` and `k3d` (Homebrew installs both automatically).
+No additional dependencies required.
 
 ## How the formula gets here
 

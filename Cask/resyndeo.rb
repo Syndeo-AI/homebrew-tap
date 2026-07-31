@@ -11,11 +11,8 @@ cask "resyndeo" do
 
   url "https://syndeo-releases-dev.s3.us-east-1.amazonaws.com/resyndeo/v#{version}/Resyndeo-darwin-#{arch}.dmg"
   name "Resyndeo"
-  desc "Manage your local Resyndeo cluster from the desktop"
+  desc "Manage Resyndeo Cloud apps from the desktop"
   homepage "https://resyndeo.com"
-
-  depends_on formula: "helm@3"
-  depends_on formula: "k3d"
 
   app "Resyndeo.app"
   binary "#{appdir}/Resyndeo.app/Contents/MacOS/resyndeo-cli", target: "resyndeo"
