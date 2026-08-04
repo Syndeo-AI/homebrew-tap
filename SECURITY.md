@@ -7,6 +7,6 @@
 Report privately via:
 
 1. [GitHub private vulnerability reporting](https://github.com/Syndeo-AI/homebrew-tap/security/advisories/new) (preferred)
-2. Email **security@resyndeo.com**
+2. Email **security@fixcodenow.com**
 
 We aim to acknowledge reports within two business days.
