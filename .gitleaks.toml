@@ -1,4 +1,4 @@
-title = "Resyndeo gitleaks config"
+title = "FixCodeNow gitleaks config"
 
 [extend]
 useDefault = true

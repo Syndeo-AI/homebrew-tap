@@ -34,7 +34,7 @@ This Code of Conduct applies within all community spaces and when an individual 
 
 ## Enforcement
 
-Report unacceptable behavior to **conduct@resyndeo.com**. All complaints will be reviewed and investigated promptly and fairly.
+Report unacceptable behavior to **conduct@fixcodenow.com**. All complaints will be reviewed and investigated promptly and fairly.
 
 ## Attribution
 
