@@ -5,21 +5,21 @@
 class Fixcodenow < Formula
   desc "CLI for shipping apps to FixCodeNow Cloud."
   homepage "https://fixcodenow.com"
-  version "0.47.0"
+  version "0.48.0"
   license "proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://syndeo-releases-dev.s3.us-east-1.amazonaws.com/fixcodenow/v0.47.0/fixcodenow_darwin_amd64.tar.gz"
-      sha256 "2361734ca7cf5f541e720a51fb298efdc557144d4232fe7c53c1de7e5fc3883f"
+      url "https://syndeo-releases-dev.s3.us-east-1.amazonaws.com/fixcodenow/v0.48.0/fixcodenow_darwin_amd64.tar.gz"
+      sha256 "9c478e5b8f2eb386ca967f0326734a51c6bc94772d7261f53378c46f54961e2d"
 
       define_method(:install) do
         bin.install "fixcodenow"
       end
     end
     if Hardware::CPU.arm?
-      url "https://syndeo-releases-dev.s3.us-east-1.amazonaws.com/fixcodenow/v0.47.0/fixcodenow_darwin_arm64.tar.gz"
-      sha256 "0e8d04d84ff91e00935751037db241241ebf84837e32a958381bd088f86540e1"
+      url "https://syndeo-releases-dev.s3.us-east-1.amazonaws.com/fixcodenow/v0.48.0/fixcodenow_darwin_arm64.tar.gz"
+      sha256 "924cd1a6e10c530fc4aefc188c2dc7d915a12678168b2ffba2fab6f4bae1629c"
 
       define_method(:install) do
         bin.install "fixcodenow"
@@ -29,15 +29,15 @@ class Fixcodenow < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://syndeo-releases-dev.s3.us-east-1.amazonaws.com/fixcodenow/v0.47.0/fixcodenow_linux_amd64.tar.gz"
-      sha256 "0f2668bb5b93bd4de0998908d3c56fcb3f92bd92181a11b68b4e57a12bc0e287"
+      url "https://syndeo-releases-dev.s3.us-east-1.amazonaws.com/fixcodenow/v0.48.0/fixcodenow_linux_amd64.tar.gz"
+      sha256 "4c3372921bb04e4ecaa52a217331d0cf03597679ef706a21610af452b3a8ab28"
       define_method(:install) do
         bin.install "fixcodenow"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://syndeo-releases-dev.s3.us-east-1.amazonaws.com/fixcodenow/v0.47.0/fixcodenow_linux_arm64.tar.gz"
-      sha256 "f6febab7bce59f5ec9303741a56e4656d7301904f861fb5a51f62c3f5772b1d9"
+      url "https://syndeo-releases-dev.s3.us-east-1.amazonaws.com/fixcodenow/v0.48.0/fixcodenow_linux_arm64.tar.gz"
+      sha256 "d714e0cf6d17aea89b18a7eba68542d49b453d02631142cea488c28d78b0d7f9"
       define_method(:install) do
         bin.install "fixcodenow"
       end
